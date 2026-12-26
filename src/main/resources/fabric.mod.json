@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "donutdono",
+  "version": "${version}",
+  "name": "Donut Dono Alerts",
+  "description": "10M+ /pay alinca ekranda bagis animasyonu.",
+  "environment": "client",
+  "entrypoints": { "client": ["dono.DonoMod"] },
+  "depends": { "minecraft": "~26.4", "fabricloader": ">=0.20.1", "fabric-api": "*", "java": ">=25" }
+}
